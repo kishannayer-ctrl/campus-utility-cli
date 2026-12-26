@@ -10,4 +10,4 @@ A Semester 3 CSE micro-project for VTU students to calculate attendance shortage
 
 ## Run Tests
 ```bash
-python -m unittest discover -s tests
+python main.py
